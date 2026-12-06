@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pasteleria Milys</title>
+    <title>Pizzería Don Luiggi</title>
     
     <!-- Necesario para que funcione Bootstrap -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     
-    <link rel="stylesheet" href="Css/Reposteria.css">
-    <link rel="icon" type="image/png" href="Imgs/LogoCupCake.png">
+    <link rel="stylesheet" href="Css/Pizzeria.css">
+    <link rel="icon" type="image/png" href="Imgs/LogoPizza.png">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
@@ -18,24 +18,25 @@
     
     <!-- BARRA DE NAVEGACIÓN -->
     <header id="header">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-mily fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-pizzeria fixed-top">
             <div class="container">
 
-                <a href ="#" class="navbar-brand text-white d-flex">
-                    <img src="Imgs/LogoCupCake.png" alt="Mily's Pasteleria" class="logo-navbar">
-                    <h2>Mily's Pastelería</h2>
+                <a href ="#" class="navbar-brand text-white d-flex align-items-center">
+                    <img src="Imgs/LogoPizza.png" alt="Pizzería Don Luiggi" class="logo-navbar">
+                    <h2 class="ms-2 mb-0">Pizzería Don Luiggi</h2>
                 </a>
                 
-                <button class="navbar-toggler"
-                type="button" data-bs-toggle="collapse" data-bs-target="#menu"
-                aria-controls="menu" aria-expanded="false" aria-label="Mostrar Menú">
-                <span class="navbar-toggler-icon"></span></button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Mostrar Menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
                 
                 <div class="collapse navbar-collapse" id="menu">
                     <div class="navbar-nav ms-auto">
-                        <a href="#" class="nav-link text-white nav-mobile">Inicio</a>
-                        <a href="#productos" class="nav-link text-white nav-mobile">Productos</a>
+                        <a href="#inicio" class="nav-link text-white nav-mobile">Inicio</a>
+                        <a href="#carta" class="nav-link text-white nav-mobile">Carta</a>
                         <a href="#nosotros" class="nav-link text-white nav-mobile">Sobre Nosotros</a>
+                        <a href="#ubicacion" class="nav-link text-white nav-mobile">Ubicación</a>
                         <a href="#contacto" class="nav-link text-white nav-mobile">Contacto</a>
                     </div>            
                 </div>
@@ -46,56 +47,199 @@
     <main class="flex-grow-1">
     <!-- flex-grow-1 ocupa el espacio que no ocupan la barra de navegación y el footer -->
 
-        <section class="py-3">
+        <!-- HERO PRINCIPAL -->
+        <section class="py-3" id="inicio">
             <div class="container text-center">
-                <a href ="#" class="navbar-brand text-white">
-                    <img src="Imgs/LogoBrand.png" alt="Mily's Pasteleria" class="logoTitulo">
-                </a>
-                <h1 class="display-4"></h1>
+                <h1 class="display-3 fw-bold">Las mejores pizzas artesanales</h1>
                 <p class="lead"><strong>
-                    Tartas, cupcakes, galletas decoradas, donas, alfajores y repostería 
-                    artesanal personalizada para cumpleaños, bodas, comuniones, eventos 
-                    y cualquier ocasión que merezca convertirse en un dulce momento inolvidable.</strong>
+                    Pizzas, vinos, postres y comida rápida elaborados con ingredientes 
+                    frescos y el auténtico sabor italiano.</strong>
                 </p>
-                <img src="Imgs/FotoPortada2.jpg" alt="Pasteleria MILY's" class="img-fluid rounded">
+                <div class="mt-4">
+                    <a href="#carta" class="btn btn-danger btn-lg me-2">Ver Carta</a>
+                    <a href="#contacto" class="btn btn-dark btn-lg">Reservas</a>
+                </div>
             </div>
         </section>
 
-        <!-- Sección: PRODUCTOS -->
-        <section class="container my-4" id="productos">
-            
-            <h2 class="text-center mb-3">Nuestros Productos</h2>
-            
-            <div class="row g-3" id="contenedorProductos">
-                
-                <!-- Aquí se insertan los cards que contiene 'productos.json' -->
-                
+        <!-- PROMOCIONES DESTACADAS -->
+        <section class="container my-5" id="promociones">
+            <h2 class="text-center mb-4 secciones">Promociones Destacadas</h2>
+            <div class="carousel slide" id="carouselPromociones" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <!-- PROMOCION 1 - PIZZAS -->
+                    <div class="carousel-item active">
+                        <img src="Imgs/Promociones/Pizza.png" class="d-block w-100 rounded" alt="Promoción Pizza">
+                        <div class="carousel-caption bg-dark bg-opacity-50 rounded caption-promocion">
+                            <h3>2x1 en Pizzas Familiares</h3>
+                            <p>Todos los martes.</p>
+                        </div>
+                    </div>
+                    <!-- PROMOCION 2 - VINOS -->
+                    <div class="carousel-item">
+                        <img src="Imgs/Promociones/Vino.png" class="d-block w-100 rounded" alt="Promoción Vinos">
+                        <div class="carousel-caption bg-dark bg-opacity-50 rounded caption-promocion">
+                            <h3>20% Descuento en Vinos</h3>
+                            <p>Selección especial de la casa.</p>
+                        </div>
+                    </div>
+                    <!-- PROMOCION 3 - POSTRES -->
+                    <div class="carousel-item">
+                        <img src="Imgs/Promociones/Tarta.png" class="d-block w-100 rounded" alt="Promoción Postres">
+                        <div class="carousel-caption bg-dark bg-opacity-50 rounded caption-promocion">
+                            <h3>Postre Gratis</h3>
+                            <p>En compras superiores a 30$</p>
+                        </div>
+                    </div>                    
+                </div>
+                <!-- BOTÓN PREV -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPromociones" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <!-- BOTÓN NEXT -->    
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselPromociones" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- NUESTRA CARTA -->
+        <section class="container my-5" id="carta">
+            <h2 class="text-center mb-4 secciones">Nuestra carta</h2>
+        
+            <ul class="nav nav-tabs justify-content-center" id="menuCarta">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#pizzas">
+                        <i class="fa-solid fa-pizza-slice me-2"></i>
+                        Pizzas
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#vinos">
+                        <i class="fa-solid fa-wine-glass me-2"></i>
+                        Vinos
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#postres">
+                        <i class="fa-solid fa-cake-candles me-2"></i>
+                        Postres
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#rapida">
+                        <i class="fa-solid fa-burger me-2"></i>
+                        Comida Rápida
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content mt-4">
+
+                <!-- PESTAÑA PIZZAS  -->
+                <div class="tab-pane fade show active" id="pizzas">
+                    <h3 class="titulo-categoria">Nuestras Pizzas</h3>
+                    <p class="text-center">Margarita, Pepperoni, Cuatro quesos y mucho más.</p>
+                    
+                    <div class="row g-4" id="contenedorPizzas">
+
+                    </div>
+                </div>
+
+                <!-- PESTAÑA VINOS -->
+                <div class="tab-pane fade" id="vinos">
+                    <h3 class="titulo-categoria"">Selección de Vinos</h3>
+                    <p class="text-center">Tinto, Blanco, Rosado, Espumoso, Generoso y Dulce.</p>
+
+                    <div class="row g-4" id="contenedorVinos">
+
+                    </div>
+                </div>
+
+                <!-- PESTAÑA POSTRES -->
+                <div class="tab-pane fade" id="postres">
+                    <h3 class="titulo-categoria">Postres Artesanales</h3>
+                    <p class="text-center">Tarta de chocolate, de limón, Pie de manzana</p>
+
+                    <div class="row g-4" id="contenedorPostres">
+
+                    </div>
+                </div>
+
+                <!-- PESTAÑA COMIDA RÁPIDA -->
+                <div class="tab-pane fade" id="rapida">
+                    <h3 class="titulo-categoria">Comida Rápida</h3>
+                    <p class="text-center">Alitas a la BBQ, Patatas fritas, Hamburguesas.</p>
+
+                    <div class="row g-4" id="contenedorRapida">
+
+                    </div>
+                </div>
             </div>
 
         </section>
 
         <!-- Sección: SOBRE NOSOTROS -->
         <section class="container mt-5" id="nosotros">
-            <div class="row align-items-center">
+            <div class="row align-items-center text-center">
+                <h2 class="text-center mb-2 secciones">Sobre Nosotros</h2>
                 <div class="col-12 col-lg-6 text-center">
-                    <img src="Imgs/LogoBarNav.png" alt="Pasteleria MILY's" class="img-fluid rounded w-75">
+                    <img src="Imgs/BrandPizza.png" alt="Pizzería Don Luiggi" class="img-fluid rounded w-75">
                 </div>
 
-                <div class="col-12 col-lg-6 text-center mt-4">
-                    <h2>Sobre Nosotros</h2>
+                <div class="col-12 col-lg-6 text-center mt-2">
                     <p>
-                        En <strong>MILY'S Pastelería</strong> transformamos ingredientes de calidad en 
-                        dulces momentos inolvidables. Elaboramos tortas, cupcakes, galletas 
-                        decoradas, donas, alfajores y creaciones personalizadas de forma 
-                        artesanal, poniendo amor, creatividad y dedicación en cada detalle.
+                        En <strong>Don Luiggi</strong> creemos que una buena pizza tiene el poder de reunir 
+                        a las personas alrededor de una mesa. Inspirados en la tradición italiana y elaborando 
+                        cada receta con dedicación, ofrecemos pizzas preparadas con ingredientes seleccionados, 
+                        masas cuidadosamente trabajadas y sabores que conquistan desde el primer bocado.</p>
+                    <p>
+                        En <strong>Don Luiggi</strong>, no solo preparamos pizzas; creamos momentos para disfrutar, 
+                        celebrar y compartir. Porque para nosotros, el auténtico sabor es aquel que une a las personas.
                     </p>
                 </div>
             </div>
         </section>
 
+        <!-- Sección: UBICACIÓN Y HORARIO -->
+        <section class="container mt-5" id="ubicacion">
+            <h2 class="text-center mb-4 secciones">Ubicación y Horario</h2>
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="card h-100">
+                        <div class="card-body p-0">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d335.6941971910767!2d-2.5036892264722903!3d43.36534692503511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4e272056abba17%3A0xe843960a19e56a87!2sPizza%20Mamma%20Mia%20Lekeitio!5e0!3m2!1ses!2ses!4v1796585739658!5m2!1ses!2ses" width="100%" height="450" style="border:0" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4>Dirección</h4>
+                            <p>Paskual Abaroa Etorbidea, 37, bajo, 48280 Lekeitio, Vizcaya</p>
+                            <hr>
+                            <h4>Horarios</h4>
+                            <p>Lunes - Jueves<br>13:00 - 23:00</p>
+                            <p>Viernes - Domingo<br>13:00 - 00:00</p>
+                        </div>
+                    </div>
+                </div>    
+            </div>
+        </section>
+
+
         <!-- Sección: CONTACTO -->
-        <section class="container my-3" id="contacto">
-            <h2 class="text-center mb-4">Contacto</h2>
+        <section class="container mt-5 mb-5" id="contacto">
+            <h2 class="text-center mb-4 secciones">Contacto</h2>
             <div class="row justify-content-center">
                 <div class="col-12 col-md-8 col-lg-6">
                     <!-- Formulario -->
@@ -115,7 +259,7 @@
                             <textarea rows="4" class="form-control" id="mensaje" required></textarea>
                             <div class="invalid-feedback">Debes escribir un mensaje.</div>                          
                         </div>
-                        <button type="submit" class="btn btn-mily w-100 mt-3">Enviar</button>
+                        <button type="submit" class="btn btn-danger w-100 mt-3">Enviar</button>
                     </form>
                 </div>
             </div>
@@ -123,42 +267,39 @@
 
         <!-- Mensaje de alerta -->
         <div class="alert alert-success mt-3 d-none" id="mensajeExito">
-            Gracias por contactar con MILY's. Te responderemos lo antes posible.
+            Gracias por contactar con la <strong>Pizzería Don Luiggi</strong>. Te responderemos lo antes posible.
         </div>
 
     </main>
 
     <!-- PIE DE PÁGINA -->
-    <footer class="text-white py-3 bg-mily">
+    <footer class="text-white py-3 bg-pizzeria">
         <div class="container text-center">
-            <p>2026 MILY's Pastelería. Derechos reservados.</p>
+            <p>&copy; 2026 Pizzería Don Luiggi. Derechos reservados.</p>
         </div>
     </footer>  
     
-    <!-- CUADRO MODAL - Galeria de Fotos -->
-    <div class="modal fade" tabindex="-1" id="modalGaleria">
-        <div class="modal-dialog modal-lg">
+    <!-- CUADRO MODAL - Productos -->
+    <div class="modal fade" tabindex="-1" id="modalProducto">
+        <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title" id="tituloModal"></h5>
+                    <h5 class="modal-title">
+                        <span id="tituloModal"></span>
+                        <span class="badge bg-success ms-2" id="precioModal"></span>
+                    </h5>  
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body">
-                    <div class="carousel slide" id="carruselGaleria">
-                        <div class="carousel-inner" id="contenidoCarrusel"></div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carruselGaleria" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon"></span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carruselGaleria" data-bs-slide="next">
-                            <span class="carousel-control-next-icon"></span>
-                        </button>
-                    </div>
-                    <div class="text-center mt-4">
-                        <button class="btn btn-mily me-2" id="btnSolicitarModal">
-                            Solicitar información
-                        </button>
-                        <button class="btn btn-success" id="btnWhatsappModal">WhatsApp</button>
-                    </div>
+                    <img class="img-fluid rounded mb-3" alt="" id="imagenModal">
+                    <p id="descripcionModal"></p>
+                    <p id="ingredientesModal"></p>
+                </div>
+                <div class="text-center mb-2">
+                    <a class="btn btn-success" id="btnWhatsappModal">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Pedir por Whatsapp
+                    </a>
                 </div>
             </div>
         </div>
@@ -166,7 +307,7 @@
 
     <!-- Botón flotante de Whatsapp -->
     <a
-        href="https://wa.me/51941365456?text=Hola,%20he%20visitado%20la%20web%20de%20MILY'S%20Pastelería%20y%20me%20gustaría%20recibir%20más%20información%20sobre%20sus%20productos."
+        href="https://wa.me/34603220697?text=Hola,%20he%20visitado%20la%20web%20de%20Pizzería%20Don%20Luiggi%20y%20me%20gustaría%20recibir%20más%20información%20sobre%20sus%20productos."
         class="whatsapp-float" target="_blank">
 
         <i class="fa-brands fa-whatsapp"></i>
@@ -174,15 +315,16 @@
 
     <!-- JAVASCRIPT -->
 
-    <!-- EmailJS -->
+    <!-- EmailJS - DEBO DE CAMBIAR EL CORREO ELECTRÓNICO DE DESTINO -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <!-- Necesario para que funcione Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Scripts propios -->
+
     <script src="JavaScripts/barraNavegacion.js"></script>
-    <script src="JavaScripts/productos.js"></script>
+    <script src="JavaScripts/carta.js"></script>
     <script src="JavaScripts/formulario.js"></script>
 
     <!-- EmailJS: https://dashboard.emailjs.com/sign-in -->

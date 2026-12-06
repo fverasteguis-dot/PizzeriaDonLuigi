@@ -45,7 +45,7 @@ formulario.addEventListener("submit", function(event){
         nombre.classList.add("is-valid");
     }
 
-    // Si el 'correo' està vacío o mal escrito, es inválido
+    // Si el 'correo' está vacío o mal escrito, es inválido
     if(!validarEmail(correo.value)){
         correo.classList.remove("is-valid");
         correo.classList.add("is-invalid");
@@ -69,8 +69,8 @@ formulario.addEventListener("submit", function(event){
     if(valido){
                 
         emailjs.send(
-            "service_euv0ezv", // Service ID (emailJS)
-            "template_cryzzqk", // Template ID (emailJS)
+            "service_zt2cldk", // Service ID (emailJS)
+            "template_baptg0s", // Template ID (emailJS)
             datos
         ).then(function(){
             alerta.classList.remove("d-none");

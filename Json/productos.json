@@ -1,167 +1,61 @@
 [
     {
         "id": 1,
-        "titulo": "Alfajores",
-        "precio": 25.00,
-        "descripcion": "Alfajores pequeños, medianos y grandes de vainilla. Personalizados de distintas temáticas.",
-        "imagen": "Imgs/Alfajores/Portada.jpeg",
-
-        "galeria": [
-            "Imgs/Alfajores/1.jpeg",
-            "Imgs/Alfajores/2.jpeg",
-            "Imgs/Alfajores/3.jpeg",
-            "Imgs/Alfajores/4.jpeg",
-            "Imgs/Alfajores/5.jpeg",
-            "Imgs/Alfajores/6.jpeg",
-            "Imgs/Alfajores/7.jpeg",
-            "Imgs/Alfajores/8.jpeg",
-            "Imgs/Alfajores/9.jpeg",
-            "Imgs/Alfajores/10.jpeg",
-            "Imgs/Alfajores/11.jpeg",
-            "Imgs/Alfajores/12.jpeg",
-            "Imgs/Alfajores/13.jpeg",
-            "Imgs/Alfajores/14.jpeg",
-            "Imgs/Alfajores/15.jpeg"
-        ]
+        "categoria": "pizzas",
+        "nombre": "Pizza Margarita",
+        "descripcion": "La pizza Margarita es una receta clásica de la gastronomía italiana, reconocida por su sencillez y equilibrio de sabores. Combina una base de masa artesanal con salsa de tomate, queso mozzarella fundido y hojas frescas de albahaca, creando una pizza ligera, aromática y deliciosa que resalta la calidad de sus ingredientes.",
+        "ingredientes": "Masa para pizza, salsa de tomate, queso mozzarella, albahaca fresca, aceite de oliva extra virgen, orégano (opcional).",
+        "imagen": "Imgs/Pizzas/1-Margarita.png",
+        "precio": "12.90€"
     },
 
     {
         "id": 2,
-        "titulo": "Cupcake",
-        "precio": 18.00,
-        "descripcion": "Cupcakes clásico de chocolate y vainilla. Especiales: panetón, inglés, velvet red, chocolate y zanahoria. Se venden en paquetes de 6, 9 o 12 unidades.",
-        "imagen": "Imgs/Cupcake/Portada.jpeg",
-
-        "galeria": [
-            "Imgs/Cupcake/1.jpeg",
-            "Imgs/Cupcake/2.jpeg",
-            "Imgs/Cupcake/3.jpeg"
-        ]
+        "categoria": "pizzas",
+        "nombre": "Pizza Pepperoni",
+        "descripcion": "Una de las pizzas más populares, elaborada con una base de masa artesanal, salsa de tomate, abundante queso mozzarella fundido y rodajas de pepperoni ligeramente especiadas. Su combinación de queso cremoso y pepperoni crujiente aporta un sabor intenso y equilibrado, ideal para los amantes de las pizzas tradicionales.",
+        "ingredientes": "Masa para pizza, salsa de tomate, queso mozzarella, pepperoni, orégano, aceite de oliva",
+        "imagen": "Imgs/Pizzas/2-Pepperoni.png",
+        "precio": "12.90€"
     },
 
     {
         "id": 3,
-        "titulo": "Donas",
-        "precio": 3.00,
-        "descripcion": "Donas de vainilla bañado en chocolate bitter o blanco con o sin diseño.",
-        "imagen": "Imgs/Donas/Portada.jpeg",
-        
-        "galeria": [
-            "Imgs/Donas/1.jpeg"
-        ]
+        "categoria": "pizzas",
+        "nombre": "Pizza Cuatro Quesos",
+        "descripcion": "Una deliciosa pizza elaborada con una selección de cuatro quesos cuidadosamente combinados para ofrecer una textura cremosa y un sabor intenso. Su mezcla de quesos fundidos crea una experiencia suave, aromática y llena de matices, ideal para los amantes del queso.",
+        "ingredientes": "Masa para pizza, mozzarella, gorgonzola o queso azul, parmesano, queso provolone o fontina, orégano, aceite de oliva.",
+        "imagen": "Imgs/Pizzas/3-CuatroQuesos.png",
+        "precio": "12.90€"
     },
 
     {
-        "id": 4,
-        "titulo": "Empanadas",
-        "precio": 15.00,
-        "descripcion": "Empanadas de carne, pollo y mixtas",
-        "imagen": "Imgs/Empanadas/Portada.jpeg",
-        
-        "galeria": [
-            "Imgs/Empanadas/1.jpeg",
-            "Imgs/Empanadas/2.jpeg"
-        ]   
+        "id": 101,
+        "categoria": "vinos",
+        "nombre": "Vino Tinto",
+        "descripcion": "Aromas intensos y sabor equilibrado.",
+        "ingredientes": "",
+        "imagen": "Imgs/Vinos/1-Tinto.png",
+        "precio": "12.90€"
     },
 
     {
-        "id": 5,
-        "titulo": "Galletas Decoradas",
-        "precio": 35.00,
-        "descripcion": "Galletas decoradas de diversas temáticas: Harry Potter, Halloween, fiestas patrias, etc.",
-        "imagen": "Imgs/GalletasDecoradas/Portada.jpeg",
-        
-        "galeria": [
-            "Imgs/GalletasDecoradas/1.jpeg",
-            "Imgs/GalletasDecoradas/2.jpeg",
-            "Imgs/GalletasDecoradas/3.jpeg",
-            "Imgs/GalletasDecoradas/4.jpeg",
-            "Imgs/GalletasDecoradas/5.jpeg",
-            "Imgs/GalletasDecoradas/6.jpeg",
-            "Imgs/GalletasDecoradas/7.jpeg",
-            "Imgs/GalletasDecoradas/8.jpeg",
-            "Imgs/GalletasDecoradas/9.jpeg",
-            "Imgs/GalletasDecoradas/10.jpeg",
-            "Imgs/GalletasDecoradas/11.jpeg",
-            "Imgs/GalletasDecoradas/12.jpeg",
-            "Imgs/GalletasDecoradas/13.jpeg",
-            "Imgs/GalletasDecoradas/14.jpeg",
-            "Imgs/GalletasDecoradas/15.jpeg",
-            "Imgs/GalletasDecoradas/16.jpeg",
-            "Imgs/GalletasDecoradas/17.jpeg",
-            "Imgs/GalletasDecoradas/18.jpeg",
-            "Imgs/GalletasDecoradas/19.jpeg",
-            "Imgs/GalletasDecoradas/20.jpeg"
-        ]    
+        "id": 201,
+        "categoria": "postres",
+        "nombre": "Tarta de Chocolate",
+        "descripcion": "Bizcocho de cacao y mousse de chocolate.",
+        "ingredientes": "",
+        "imagen": "Imgs/Tartas/1-Chocolate.png",
+        "precio": "12.90€"
     },
 
     {
-        "id": 6,
-        "titulo": "Maquetas",
-        "precio": 60.00,
-        "descripcion": "Maquetas de tortas para cumpleaños, bautizos, matrimonios. Temáticas diversas.",
-        "imagen": "Imgs/Maquetas/Portada.jpeg",
-        
-        "galeria": [
-            "Imgs/Maquetas/1.jpeg"
-        ]   
-    },
-
-    {
-        "id": 7,
-        "titulo": "Tortas",
-        "precio": 70.00,
-        "descripcion": "Tortas de vainilla, chocolate, velvet red, panetón, de novia, inglés, de higos, etc.",
-        "imagen": "Imgs/Tortas/Portada.jpeg",
-        
-        "galeria": [
-            "Imgs/Tortas/1.jpeg",
-            "Imgs/Tortas/2.jpeg",
-            "Imgs/Tortas/3.jpeg",
-            "Imgs/Tortas/4.jpeg",
-            "Imgs/Tortas/5.jpeg",
-            "Imgs/Tortas/6.jpeg",
-            "Imgs/Tortas/7.jpeg",
-            "Imgs/Tortas/8.jpeg",
-            "Imgs/Tortas/9.jpeg",
-            "Imgs/Tortas/10.jpeg",
-            "Imgs/Tortas/11.jpeg",
-            "Imgs/Tortas/12.jpeg",
-            "Imgs/Tortas/13.jpeg",
-            "Imgs/Tortas/14.jpeg"
-        ]    
-    },
-    
-    {
-        "id": 8,
-        "titulo": "Tortas Personalizadas",
-        "precio": 70.00,
-        "descripcion": "Tortas personalizadas para eventos especiales: matrimonios, cumpleaños, bautizos, baby shower, etc.",
-        "imagen": "Imgs/TortasPersonalizadas/Portada.jpeg",
-        
-        "galeria": [
-            "Imgs/TortasPersonalizadas/1.jpeg",
-            "Imgs/TortasPersonalizadas/2.jpeg",
-            "Imgs/TortasPersonalizadas/3.jpeg",
-            "Imgs/TortasPersonalizadas/4.jpeg",
-            "Imgs/TortasPersonalizadas/5.jpeg",
-            "Imgs/TortasPersonalizadas/6.jpeg",
-            "Imgs/TortasPersonalizadas/7.jpeg"
-        ]    
-    },
-
-    {
-        "id": 9,
-        "titulo": "NAVIDAD",
-        "precio": 20,
-        "descripcion": "Kits de navidad: galletas de casitas armables, para pintar y para regalar. Kekes ingles con glasé.",
-        "imagen": "Imgs/Navidad/Portada.jpg",
-        
-        "galeria": [
-            "Imgs/Navidad/1.jpeg",
-            "Imgs/Navidad/2.jpeg",
-            "Imgs/Navidad/3.jpeg",
-            "Imgs/Navidad/4.jpeg"
-        ]    
+        "id": 301,
+        "categoria": "rapida",
+        "nombre": "Alitas a la BBQ",
+        "descripcion": "Alitas a la BBQ de sabor ahumado y ligeramente dulce.",
+        "ingredientes": "",
+        "imagen": "Imgs/ComidaRapida/1-AlitasBBQ.png",
+        "precio": "12.90€"
     }
 ]
