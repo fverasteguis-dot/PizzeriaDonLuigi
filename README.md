@@ -1,81 +1,67 @@
-# 🍰 MILY'S Pastelería
+# 🍕 Pizzería Don Luigi
 
-Sitio web responsive desarrollado para una pastelería artesanal especializada en la elaboración de tartas, cupcakes, galletas decoradas, alfajores, 
-donas y otros productos personalizados para celebraciones y eventos especiales.
+Sitio web desarrollado para una pizzería especializada en pizzas artesanales, vinos, postres y comida rápida.
 
-## 🌐 Demo
+## 📌 Descripción
 
-Puedes visitar la página web en:
+Pizzería Don Luigi es una aplicación web responsive desarrollada con HTML, CSS, Bootstrap 5 y JavaScript.
 
-https://fverasteguis-dot.github.io/MilysPasteleria/
+La página permite visualizar promociones destacadas, explorar la carta organizada por categorías y consultar los detalles de cada producto mediante ventanas modales dinámicas.
 
-## ✨ Características
+## 🚀 Funcionalidades
 
-- Diseño responsive adaptado a móviles, tablets y ordenadores.
-- Catálogo dinámico de productos gestionado mediante JSON.
-- Galería de imágenes por producto.
-- Modal interactivo con carrusel de fotografías.
-- Formulario de contacto validado mediante JavaScript.
-- Integración con EmailJS para el envío de consultas.
-- Contacto directo mediante WhatsApp.
-- Navegación optimizada para dispositivos móviles.
-- Diseño desarrollado con Bootstrap 5.
+- ✅ Diseño responsive para móviles, tablets y escritorio.
+- ✅ Menú de navegación adaptable.
+- ✅ Carrusel de promociones.
+- ✅ Carta organizada mediante Bootstrap Tabs.
+- ✅ Productos cargados dinámicamente desde JSON.
+- ✅ Filtrado por categorías.
+- ✅ Ventanas modales con información detallada.
+- ✅ Integración con WhatsApp para pedidos.
+- ✅ Componentes Bootstrap personalizados.
 
 ## 🛠️ Tecnologías utilizadas
 
 - HTML5
 - CSS3
-- JavaScript (ES6)
 - Bootstrap 5
+- JavaScript ES6
 - JSON
-- EmailJS
-- Git y GitHub
+- Git
 - GitHub Pages
 
 ## 📂 Estructura del proyecto
 
 ```text
-MilysPasteleria/
+PizzeriaDonLuigi
 │
-├── Css/
+├── Css
 │   └── Reposteria.css
 │
-├── Imgs/
-│   └── Recursos gráficos e imágenes de productos
+├── Imgs
 │
-├── JavaScripts/
+├── JavaScripts
 │   ├── barraNavegacion.js
-│   ├── formulario.js
-│   └── productos.js
+│   ├── carta.js
+│   └── formulario.js
 │
-├── Json/
+├── Json
 │   └── productos.json
 │
 └── index.html
 ```
 
-## 📸 Funcionalidades destacadas
+## 📱 Categorías disponibles
 
-### Catálogo dinámico
-Los productos se cargan desde un archivo JSON, facilitando la ampliación y mantenimiento del catálogo.
+- 🍕 Pizzas
+- 🍷 Vinos
+- 🍰 Postres
+- 🍔 Comida Rápida
 
-### Galerías de productos
-Cada producto puede mostrar una galería personalizada de imágenes mediante un modal Bootstrap y un carrusel interactivo.
+## 💬 Contacto
 
-### Contacto rápido
-Los visitantes pueden:
-
-- Solicitar información mediante formulario.
-- Contactar directamente por WhatsApp.
-- Enviar consultas por correo electrónico mediante EmailJS.
-
-## 🎂 Objetivo del proyecto
-
-Desarrollar una página web moderna, visual y fácil de mantener para una repostería artesanal, ofreciendo una experiencia atractiva para los 
-clientes y facilitando la gestión de los productos y consultas.
+Los pedidos y consultas pueden realizarse directamente mediante el botón de WhatsApp integrado en la aplicación.
 
 ## 👨‍💻 Autor
 
-Francis Verastegui
-
-Proyecto desarrollado como práctica de desarrollo web frontend utilizando tecnologías modernas y despliegue mediante GitHub Pages.
+Proyecto desarrollado por Francis Verástegui como práctica de desarrollo web utilizando Bootstrap y JavaScript.
